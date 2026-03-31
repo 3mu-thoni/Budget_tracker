@@ -17,8 +17,8 @@ return new class extends Migration
             $table->string('name');
             $table->string('color', 7)->default('#6366f1'); // hex color
             $table->enum('type', ['income', 'expense']);
+            $table->decimal('budget_limit', 12, 2)->nullable();
             $table->timestamps();
-            $table->decimal('budget_limit', 12, 2)->nullable()->after('color');
         });
     }
 
